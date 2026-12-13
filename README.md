@@ -20,8 +20,8 @@ UI hanya bertugas menampilkan data dan mengirim tindakan pengguna. Urusan data d
 
 ## Screenshot
 ### Daftar terisi
-![Daftar](daftar.jpg)
+![Daftar](daftar.jpeg)
 ### Validasi gagal
-![Validasi](validasi.jpg)
+![Validasi](validasi.jpeg)
 ### Setelah layar diputar
-![Rotasi](rotasi.jpg)
+![Rotasi](rotasi.jpeg)
